@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="lv-tile-bg" x1="24" y1="16" x2="228" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172a54"/>
+      <stop offset="0.55" stop-color="#10264f"/>
+      <stop offset="1" stop-color="#0a1734"/>
+    </linearGradient>
+    <radialGradient id="lv-tile-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 44) rotate(132) scale(190)">
+      <stop stop-color="#3b82f6" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lv-tile-mic" x1="102" y1="48" x2="162" y2="176" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eaf6ff"/>
+      <stop offset=".5" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <filter id="lv-tile-shadow" x="48" y="36" width="160" height="190" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#020617" flood-opacity=".38"/>
+    </filter>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#lv-tile-bg)"/>
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#lv-tile-glow)"/>
+  <rect x="9" y="9" width="238" height="238" rx="57" stroke="#a5d8ff" stroke-opacity=".22" stroke-width="2"/>
+  <g filter="url(#lv-tile-shadow)">
+    <rect x="103" y="45" width="50" height="102" rx="25" fill="url(#lv-tile-mic)"/>
+    <path d="M77 121v4.8c0 28.17 22.83 51 51 51s51-22.83 51-51V121" stroke="#7dd3fc" stroke-width="12" stroke-linecap="round"/>
+    <path d="M128 179v23M103 203h50" stroke="#7dd3fc" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <rect x="116" y="59" width="8" height="45" rx="4" fill="white" fill-opacity=".32"/>
+  <path d="M58 111v24M198 111v24" stroke="#7dd3fc" stroke-width="9" stroke-linecap="round"/>
+  <path d="M74 84c-4 6-6.5 12-8 18M182 84c4 6 6.5 12 8 18" stroke="#bae6fd" stroke-width="6" stroke-linecap="round" opacity=".72"/>
+</svg>

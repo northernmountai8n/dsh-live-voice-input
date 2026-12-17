@@ -1,0 +1,72 @@
+{
+  "name": "dsh-live-voice-input",
+  "version": "0.1.2",
+  "description": "Live voice dictation for DeepSeek Harness: local SenseVoice updates while you speak, with cost-aware chunked DeepSeek API transcription.",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "voice-input",
+    "dictation",
+    "speech-to-text",
+    "sensevoice",
+    "realtime"
+  ],
+  "author": "northernmountai8n (https://github.com/northernmountai8n)",
+  "license": "MIT",
+  "homepage": "https://github.com/northernmountai8n/dsh-live-voice-input#readme",
+  "bugs": {
+    "url": "https://github.com/northernmountai8n/dsh-live-voice-input/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/northernmountai8n/dsh-live-voice-input.git"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-timeout=25000 test/engine.test.cjs",
+    "check": "node --check index.js && node --check client.js && npm test",
+    "prepack": "npm run check"
+  },
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "screenshots.json",
+    "assets",
+    "test"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-experimental-client-ui-voice-input"
+      ]
+    }
+  }
+}

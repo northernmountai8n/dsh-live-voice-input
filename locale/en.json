@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Live voice input",
+    "description": "Speak into the DSH composer and watch words appear while you talk, without waiting for the recording to end. Click the microphone to start; switch recognition with Local / API, or open the sliders to choose a microphone. Local mode reuses the official SenseVoice provider, refreshes the current utterance about every 0.65 seconds, and keeps audio on this machine. API mode reuses official DeepSeek speech recognition, inserts text by phrase or roughly every four seconds, and sends each non-overlapping audio chunk once, billed by duration, instead of re-uploading the whole passage. Keep the official Voice input plugin enabled; first local use offers Prepare local model. Live updates touch only the range owned by this dictation. Manual edits or submission stop it automatically; Cancel or Escape discards it and restores the original draft."
+  }
+}
